@@ -1,0 +1,11 @@
+# Recon Copilot v3 - Gerekli kütüphaneler
+# Kurulum: pip install -r requirements.txt
+
+# Core
+aiohttp>=3.9.0        # Async HTTP
+numpy>=1.24.0         # ML scoring
+scikit-learn>=1.3.0   # ML pipeline
+dnspython>=2.4.0      # DNS resolution (permutation)
+
+# Opsiyonel - daha iyi raporlar için
+anthropic>=0.20.0     # Claude API (--api-key ile)

@@ -1,0 +1,19 @@
+# GİZLİ — ASLA GITHUB'A YÜKLENMESİN
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Tarama sonuçları (büyük olabilir)
+recon_sessions/
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
